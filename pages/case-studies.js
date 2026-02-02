@@ -1,6 +1,6 @@
 import Head from "next/head";
 import { LocalBusinessSchema, GoogleAnalytics, CookieBanner, StickyCTA, Header, Footer } from "@/components/SiteComponents";
-import { CaseStudiesPage } from "@/components/Pages";
+import { CaseStudiesPage } from "../components/Pages";
 
 export default function Page() {
   return (

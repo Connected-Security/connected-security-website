@@ -1,5 +1,5 @@
 import Head from "next/head";
-import { HomePage, LocalBusinessSchema, GoogleAnalytics, CookieBanner, StickyCTA } from "@/components/SiteComponents";
+import { HomePage, LocalBusinessSchema, GoogleAnalytics, CookieBanner, StickyCTA } from "../components/SiteComponents";
 
 export default function Home() {
   return (
