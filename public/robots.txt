@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://connected-security.co.uk/sitemap.xml
