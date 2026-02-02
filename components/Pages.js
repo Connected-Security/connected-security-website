@@ -1,4 +1,5 @@
-import { ContactQuickCards, ContactForm } from "@/components/SiteComponents";
+import { ContactQuickCards, ContactForm } from "./SiteComponents";
+
 
 export function AboutPage() {
   return (
